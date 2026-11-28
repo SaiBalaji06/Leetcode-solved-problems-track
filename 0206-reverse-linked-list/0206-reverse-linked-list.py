@@ -6,15 +6,17 @@
 class Solution:
     def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
         curr = head
-        Next = None
         pre = None
+        nextnode = None
 
-        while curr:
-            Next = curr.next
+
+        while curr is not None:
+            nextnode = curr.next
+
             curr.next = pre
-            pre = curr
-            curr = Next
-        
-        return pre
 
+            pre = curr
+            curr = nextnode
+
+        return pre
         
