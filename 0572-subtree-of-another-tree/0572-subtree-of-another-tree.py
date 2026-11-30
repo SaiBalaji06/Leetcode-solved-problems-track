@@ -34,22 +34,6 @@ class Solution:
         right = self.match_subtree(root.right, subRoot.right)
         return left and right
 
-        # def dfs_subtree(root, subRoot):
-        #     if (root is None) or (subRoot is None):
-        #         return False
-            
-        #     res = False
-        #     if root.val == subRoot.val:
-        #         res = match_subtree(root, subRoot)
-                
-        #     if res:
-        #         return True
-            
-        #     left = dfs_subtree(root.left, subRoot)
-        #     right = dfs_subtree(root.right, subRoot)
-        #     return left or right
-        
-        # return dfs_subtree(root, subRoot)
 
 
         
