@@ -26,27 +26,10 @@ class Solution:
         p_arr = path_search(root, p)
         q_arr = path_search(root, q)
 
-        l1 = len(p_arr)
-        l2 = len(q_arr) 
-
         if len(p_arr) < len(q_arr):
-            p_arr = p_arr + ([None] * (l2 - l1))
+            p_arr = p_arr + ([None] * (len(q_arr) - len(p_arr)))
         else:
-            q_arr = q_arr + ([None] * (l1 - l2))
-
-        for node1 in p_arr:
-            if node1:
-                print(node1.val, end = " ")
-            else:
-                print("None", end = " ")
-        print()
-        for node2 in q_arr:
-            if node2:
-                print(node2.val, end = " ")
-            else:
-                print("None")
-        
-        
+            q_arr = q_arr + ([None] * (len(p_arr) - len(q_arr)))
 
         i = 0
         j = 0
