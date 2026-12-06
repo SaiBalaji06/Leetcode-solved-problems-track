@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0033-search-in-rotated-sorted-array) |
 | [0049-group-anagrams](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0412-fizz-buzz) |
