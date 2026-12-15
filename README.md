@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0033-search-in-rotated-sorted-array) |
+| [0048-rotate-image](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0066-plus-one) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0048-rotate-image) |
 | [0463-island-perimeter](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0566-reshape-the-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1572-matrix-diagonal-sum) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0168-excel-sheet-column-title) |
