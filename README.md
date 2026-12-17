@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0222-count-complete-tree-nodes) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0412-fizz-buzz) |
@@ -326,4 +328,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
