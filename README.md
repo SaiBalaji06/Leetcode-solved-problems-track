@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0347-top-k-frequent-elements) |
 | [0463-island-perimeter](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0566-reshape-the-matrix) |
+| [0605-can-place-flowers](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0904-fruit-into-baskets) |
 | [1572-matrix-diagonal-sum](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1572-matrix-diagonal-sum) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0011-container-with-most-water) |
+| [0605-can-place-flowers](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0605-can-place-flowers) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
