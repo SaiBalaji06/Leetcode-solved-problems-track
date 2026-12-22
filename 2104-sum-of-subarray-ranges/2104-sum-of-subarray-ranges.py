@@ -7,7 +7,7 @@ class Solution:
                 for i in range(len(nums)):
                     while True:
                         if stack:
-                            if nums[i] > stack[len(stack) - 1][0]:
+                            if nums[i] >= stack[len(stack) - 1][0]:
                                 stack.pop()
                             else:
                                 res.append(stack[len(stack) - 1][1])
@@ -21,7 +21,7 @@ class Solution:
                 for i in range(len(nums)):
                     while True:
                         if stack:
-                            if nums[i] < stack[len(stack) - 1][0]:
+                            if nums[i] <= stack[len(stack) - 1][0]:
                                 stack.pop()
                             else:
                                 res.append(stack[len(stack) - 1][1])
@@ -40,7 +40,7 @@ class Solution:
                 for i in range(len(nums) - 1, -1, -1):
                     while True:
                         if stack:
-                            if nums[i] >= stack[len(stack) - 1][0]:
+                            if nums[i] > stack[len(stack) - 1][0]:
                                 stack.pop()
                             else:
                                 res.append(stack[len(stack) - 1][1])
@@ -54,7 +54,7 @@ class Solution:
                 for i in range(len(nums) - 1, -1, -1):
                     while True:
                         if stack:
-                            if nums[i] <= stack[len(stack) - 1][0]:
+                            if nums[i] < stack[len(stack) - 1][0]:
                                 stack.pop()
                             else:
                                 res.append(stack[len(stack) - 1][1])
