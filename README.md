@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0904-fruit-into-baskets) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0347-top-k-frequent-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -121,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0383-ransom-note) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quickselect
 |  |
 | ------- |
@@ -308,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0605-can-place-flowers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
