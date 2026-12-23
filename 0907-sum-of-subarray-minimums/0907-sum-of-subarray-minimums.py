@@ -42,7 +42,7 @@ class Solution:
 
         res = 0
         for i in range(len(arr)):
-            res += ((arr[i] % mod) * (i - preMin[i]) * (nextMin[(len(arr) - 1) - i] - i)) % mod
+            res += (arr[i] * (i - preMin[i]) * (nextMin[(len(arr) - 1) - i] - i)) % mod
         
         return res % mod
         
