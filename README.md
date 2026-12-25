@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -364,4 +365,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0387-first-unique-character-in-a-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
