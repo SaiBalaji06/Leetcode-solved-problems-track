@@ -6,23 +6,18 @@
 #         self.right = right
 class Solution:
     def buildTree(self, preorder: list[int], inorder: list[int]) -> TreeNode | None:
-        def divide_arr(preorder, inorder, root):
-            if not inorder:
+        def arr_to_tree(inorder_start, inorder_end, preorder_start, preorder_end, hm, root):
+            if inorder_start > inorder_end:
                 return None
             
-            hm = {}
-            for i, ele in enumerate(inorder):
-                if ele not in hm:
-                    hm[ele] = i
-                    
-            root = TreeNode(preorder[0])
+            root = TreeNode(preorder[preorder_start])
             
-            left = divide_arr(preorder[1:hm[preorder[0]] + 1], inorder[:hm[preorder[0]]], root)
-            right = divide_arr(preorder[hm[preorder[0]] + 1:], inorder[hm[preorder[0]] + 1:], root)
-            
-            root.left = left
-            root.right = right
+            root.left = arr_to_tree(inorder_start, hm[preorder[preorder_start]] - 1, preorder_start + 1, (hm[preorder[preorder_start]] - inorder_start) + preorder_start, hm, root)
+
+            root.right = arr_to_tree(hm[preorder[preorder_start]] + 1, inorder_end, (hm[preorder[preorder_start]] - inorder_start) + preorder_start + 1, preorder_end, hm, root)
             
             return root
+
+        hm = {ele:i for i, ele in enumerate(inorder)}
         
-        return divide_arr(preorder, inorder, None)
+        return arr_to_tree(0, len(inorder) - 1, 0, len(preorder) - 1, hm, None)
