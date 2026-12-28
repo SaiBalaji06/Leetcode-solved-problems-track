@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0412-fizz-buzz](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0412-fizz-buzz) |
 | [0566-reshape-the-matrix](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0566-reshape-the-matrix) |
+| [3894-traffic-signal-color](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3894-traffic-signal-color](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3894-traffic-signal-color) |
 ## Interactive
 |  |
 | ------- |
