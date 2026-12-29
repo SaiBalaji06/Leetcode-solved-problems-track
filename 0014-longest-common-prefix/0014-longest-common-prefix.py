@@ -14,9 +14,11 @@ class Solution:
                 i += 1
                 j += 1 
 
+        ln = len(strs)
+
         res = ''
         for i in range(len(arr)):
-            if arr[i] == len(strs):
+            if arr[i] == ln:
                 res += s[i]
             else:
                 break
