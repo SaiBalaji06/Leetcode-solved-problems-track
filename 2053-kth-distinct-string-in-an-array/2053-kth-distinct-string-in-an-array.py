@@ -8,15 +8,13 @@ class Solution:
                 hm[s] += 1
         
 
-        res = ""
         for s in arr:
             if hm[s] == 1:
                 k -= 1
             
             if k == 0:
-                res = s
-                break
+                return s
         
-        return res
+        return ""
 
         
