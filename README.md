@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0424-longest-repeating-character-replacement) |
 | [1768-merge-strings-alternately](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/0904-fruit-into-baskets) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaiBalaji06/Leetcode-solved-problems-track/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
